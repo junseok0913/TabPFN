@@ -1,0 +1,8 @@
+.git
+.gitignore
+*.md
+!requirements.txt
+__pycache__
+*.pyc
+*.pyo
+.env
